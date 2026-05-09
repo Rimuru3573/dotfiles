@@ -3,11 +3,11 @@
   
   # Install firefox.
   programs.firefox.enable = true;
-
+#  programs.v2rayn.enable = true;
  
   # Use latest kernel.  # $ nix search wget
   environment.systemPackages = with pkgs; [
-      wget git curl wget kitty throne hyprpaper
+      wget git curl wget kitty throne hyprpaper v2rayn
   ];
 
   fonts.packages = with pkgs; [
