@@ -122,7 +122,7 @@
 
     "custom/files": {
         "format": "",
-        "on-click": "dolphin", //choose a file manager
+        "on-click": "nautilus", //choose a file manager
         "tooltip": false,
     },
 
