@@ -4,10 +4,7 @@
       jetbrains.rust-rover obsidian bibata-cursors
   ];
 
-  home.file.".local/share/v2rayN/bin/xray" = {
-    source = "${pkgs.xray}/bin/xray";
-  };
-
+  
   home.sessionVariables = {
         CARGO_HOME = "$HOME/.cargo";
         PATH = "$HOME/.cargo/bin:$PATH";
