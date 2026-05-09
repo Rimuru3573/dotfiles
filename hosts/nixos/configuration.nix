@@ -8,22 +8,21 @@
   imports =
     [
       ./hardware-configuration.nix
-      ./modules/boot.nix
-      ./modules/network.nix
-      ./modules/locale.nix
-      ./modules/desktop.nix
-      ./modules/hardware-services.nix
-      ./modules/user.nix
-      ./modules/packages.nix
-      ./modules/firewall.nix
-      <home-manager/nixos>
+      ../../modules/boot.nix
+      ../../modules/network.nix
+      ../../modules/locale.nix
+      ../../modules/desktop.nix
+      ../../modules/hardware-services.nix
+      ../../modules/user.nix
+      ../../modules/packages.nix
+      ../../modules/firewall.nix
     ];
 
-  home-manager = {
-      useGlobalPkgs = true;
-      useUserPackages = true;
-      users.rimu = import ./home/home.nix;
-  };
+ # home-manager = {
+ #     useGlobalPkgs = true;
+ #     useUserPackages = true;
+ #     users.rimu = import ./home/home.nix;
+ # };
 
   # Nvidia
   services.xserver.videoDrivers = [ "nvidia" ];
