@@ -1,0 +1,16 @@
+{ pkgs, ... }: {
+  nixpkgs.config.allowUnfree = true;
+  
+  # Install firefox.
+  programs.firefox.enable = true;
+
+ 
+  # Use latest kernel.  # $ nix search wget
+  environment.systemPackages = with pkgs; [
+      wget git curl wget kitty throne hyprpaper
+  ];
+
+  fonts.packages = with pkgs; [
+    font-awesome roboto noto-fonts liberation_ttf
+  ];
+}
