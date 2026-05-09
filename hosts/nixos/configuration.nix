@@ -33,6 +33,10 @@
       nvidiaSettings = true;
   };
 
+
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+
   # Throne
 
   programs.throne = {
