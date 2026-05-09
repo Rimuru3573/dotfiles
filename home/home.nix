@@ -22,11 +22,29 @@
 
   gtk = {
     enable = true;
+    theme = {
+      name = "Adwaita-dark"; # Стандартная качественная темная тема
+      package = pkgs.gnome-themes-extra;
+    };
+
+    iconTheme = {
+      name = "Adwaita";
+      package = pkgs.adwaita-icon-theme;
+    };
+
     cursorTheme = {
       package = pkgs.bibata-cursors;
       name = "Bibata-Modern-Ice";
     };
   };
+
+  qt = {
+    enable = true;
+    platformTheme.name = "gtk"; # Заставляет Qt косить под настройки GTK
+    style.name = "adwaita-dark";
+  };
+
+
 
 
   # Throne

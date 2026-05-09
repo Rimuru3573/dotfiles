@@ -7,6 +7,7 @@
   
   home.sessionVariables = {
         CARGO_HOME = "$HOME/.cargo";
+        GTK_THEME = "Adwaita-dark";
         PATH = "$HOME/.cargo/bin:$PATH";
   };
 
