@@ -16,13 +16,14 @@
       ../../modules/user.nix
       ../../modules/packages.nix
       ../../modules/firewall.nix
+      <home-manager/nixos>
     ];
 
- # home-manager = {
- #     useGlobalPkgs = true;
- #     useUserPackages = true;
- #     users.rimu = import ./home/home.nix;
- # };
+  home-manager = {
+      useGlobalPkgs = true;
+      useUserPackages = true;
+      users.rimu = import ../../home/home.nix;
+  };
 
   # Nvidia
   services.xserver.videoDrivers = [ "nvidia" ];
