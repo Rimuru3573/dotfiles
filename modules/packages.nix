@@ -7,7 +7,7 @@
  
   # Use latest kernel.  # $ nix search wget
   environment.systemPackages = with pkgs; [
-      wget git curl wget kitty throne hyprpaper
+      wget git curl wget kitty throne hyprpaper v2rayn xray
   ];
 
   fonts.packages = with pkgs; [
