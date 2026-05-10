@@ -11,6 +11,6 @@
   ];
 
   fonts.packages = with pkgs; [
-    font-awesome roboto noto-fonts liberation_ttf nerdfonts
+    font-awesome roboto noto-fonts liberation_ttf nerd-fonts.meslo-lg nerd-fonts.symbols-only
   ];
 }
