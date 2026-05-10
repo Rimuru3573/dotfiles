@@ -9,6 +9,7 @@
       ./apps/rofi/rofi.nix
       ./apps/fastfetch/fastfetch.nix
       ./apps/cava/cava.nix
+      ./apps/zsh.nix
       ./hyprland/hyprland.nix
   ];
 
