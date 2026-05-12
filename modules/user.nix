@@ -4,8 +4,7 @@
       isNormalUser = true;
       description = "Rimuru";
       extraGroups = [ "networkmanager" "wheel" ];
-      packages = with pkgs; [
-          kdePackages.kate
-                            ];
   };
+  users.defaultUserShell = pkgs.zsh;
+
 }
