@@ -34,7 +34,6 @@
           server = "77.91.79.75";
           server_port = 443;
           uuid = "6469dda8-adb4-4f39-90fe-39c629bc7934";
-          flow = "";
           tls = {
             enabled = true;
             server_name = "www.microsoft.com";
@@ -47,9 +46,6 @@
               public_key = "WbGdDqSU3lou3MGUkXiT4Lnr6qvLd2hvaOLWG3T7T0M";
               short_id = "780d";
             };
-          };
-          transport = {
-            type = "tcp";
           };
         }
         {
@@ -69,4 +65,4 @@
       };
     };
   };
-}
+};
