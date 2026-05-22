@@ -16,7 +16,7 @@
       ../../modules/user.nix
       ../../modules/packages.nix
       ../../modules/firewall.nix
-      ../../modules/singbox.nix
+#      ../../modules/singbox.nix
 #      <home-manager/nixos>
     ];
 
