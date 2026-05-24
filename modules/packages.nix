@@ -7,7 +7,7 @@
  
   # Use latest kernel.  # $ nix search wget
   environment.systemPackages = with pkgs; [
-      wget git curl wget kitty throne hyprpaper nautilus direnv
+      wget git curl wget kitty throne hyprpaper nautilus direnv nftables
   ];
 
   fonts.packages = with pkgs; [
